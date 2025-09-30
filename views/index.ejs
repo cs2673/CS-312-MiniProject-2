@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Cocktail Generator</title>
+
+  <!-- Bootstrap CSS for styling -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+
+  <!-- Custom styles for layout and theme -->
+  <style>
+    body {background-color: #5e1524;}
+    h1, h2, p, a {color: #ffffff;}
+    .navbar-brand {font-size: 2rem;}
+    .random-button {background-color: #ffffff; color: #000000;}
+  </style>
+</head>
+<body>
+  <!-- Top navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">Cocktail Database - Chandler Silk</a>
+    </div>
+  </nav>
+
+  <!-- Main content area with heading and form -->
+  <div class="container">
+    <h1 class="mt-5 text-center">Generate Random Cocktail Recipe!</h1>
+    <form action="/random-cocktail" method="GET" class="text-center mt-4">
+      <button class="btn random-button">Get Random Cocktail</button>
+    </form>
+  </div>
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+          crossorigin="anonymous"></script>
+</body>
+</html>
